@@ -3,12 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/normalize.css">
+    <link rel="stylesheet" href="./css/reset.css">
+    <link rel="stylesheet" href="./css/style.css">
     <title>Classic Burger</title>
 </head>
 <body>
     <aside>
-        <button type="button"><img src="./assets/search.png" alt="search"></button>
-        <button type="button" id="4-dots"><img src="./assets/4-dots.png" alt="szczerze to nie wiem co to ma być"></button>
+        <div id="buttons">
+            <button type="button" id="search"><img src="./assets/search.png" alt="search"></button>
+            <button type="button" id="four-dots"><img src="./assets/4-dots.png" alt="szczerze to nie wiem co to ma być"></button>
+        </div>
     </aside>
     <nav>
         <button type="button">Home</button>
@@ -25,8 +30,8 @@
                 <p id="calories">472</p>
                 <p id="calories-scale">kcal</p>
             </div>
-            <img src="./assets/double.svg" alt="Double Burger">
-            <p id="big-text">Double burger</p>
+            <img src="./assets/classic.svg" alt="Classic Burger">
+            <p id="big-text">Classic burger</p>
             <div>
                 <span>Fat - </span>
                 <span class="bold">29 g</span>
@@ -43,8 +48,9 @@
                 <span>Salt - </span>
                 <span class="bold">1 g</span>
             </div>
-            <p>Two beef patties, double cheddar, tomato and
-                crisp lettuce.</p>
+            <p>The classic burger is an all-time BBQ favourite. Juicy beef patties with
+                crispy bacon, cheddar, onion, tomato and fresh lettuce, all tucked into a
+                toasted sesame bun.</p>
             <div>
                 <span id="negative">-</span>
                 <span id="amount">0</span>
@@ -52,7 +58,7 @@
             </div>
             <span>$16</span>
             <div>
-                <img src="" alt="">
+                <span>🛒</span>
                 <span>Add to Cart</span>
             </div>
         </div>
@@ -60,6 +66,25 @@
             <img src="./assets/orange-dot.png" alt="Dots">
             <div id="small-circle">
                 <p id="calories">326</p>
+                <p id="calories-scale">kcal</p>
+            </div>
+            <img src="./assets/double.svg" alt="Double Burger">
+            <p id="big-text">Double burger</p>
+            <p>Two beef patties, double cheddar, tomato and crisp lettuce.</p>
+            <div>
+                <span id="negative">-</span>
+                <span id="amount">0</span>
+                <span id="positive">+</span>
+            </div>
+            <span>$14</span>
+            <div>
+                <span>🛒</span>
+            </div>
+        </div>
+        <div class="grid">
+            <img src="./assets/orange-dot.png" alt="Dots">
+            <div id="small-circle">
+                <p id="calories">218</p>
                 <p id="calories-scale">kcal</p>
             </div>
             <img src="./assets/green.svg" alt="Green Burger">
@@ -72,14 +97,13 @@
             </div>
             <span>$18</span>
             <div>
-                <img src="" alt="">
-                <span>Add to Cart</span>
+                <span>🛒</span>
             </div>
         </div>
         <div class="grid">
             <img src="./assets/orange-dot.png" alt="Dots">
             <div id="small-circle">
-                <p id="calories">218</p>
+                <p id="calories">280</p>
                 <p id="calories-scale">kcal</p>
             </div>
             <img src="./assets/chili.svg" alt="Taj Chili Burger">
@@ -92,14 +116,13 @@
             </div>
             <span>$20</span>
             <div>
-                <img src="" alt="">
-                <span>Add to Cart</span>
+                <span>🛒</span>
             </div>
         </div>
         <div class="grid">
             <img src="./assets/orange-dot.png" alt="Dots">
             <div id="small-circle">
-                <p id="calories">280</p>
+                <p id="calories">312</p>
                 <p id="calories-scale">kcal</p>
             </div>
             <img src="./assets/healthy.svg" alt="Healthy Burger">
@@ -112,33 +135,10 @@
             </div>
             <span>$22</span>
             <div>
-                <img src="" alt="">
-                <span>Add to Cart</span>
+                <span>🛒</span>
             </div>
         </div>
-        <div class="grid">
-            <img src="./assets/orange-dot.png" alt="Dots">
-            <div id="small-circle">
-                <p id="calories">312</p>
-                <p id="calories-scale">kcal</p>
-            </div>
-            <img src="./assets/classic.svg" alt="Classic Burger">
-            <p id="big-text">Classic burger</p>
-            <p>The classic burger is an all-time BBQ favourite. Juicy beef patties with
-                crispy bacon, cheddar, onion, tomato and fresh lettuce, all tucked into a
-                toasted sesame bun.
-            </p>
-            <div>
-                <span id="negative">-</span>
-                <span id="amount">0</span>
-                <span id="positive">+</span>
-            </div>
-            <span>$14</span>
-            <div>
-                <img src="" alt="">
-                <span>Add to Cart</span>
-            </div>
-        </div>
+        
     </article>
 </body>
 </html>
